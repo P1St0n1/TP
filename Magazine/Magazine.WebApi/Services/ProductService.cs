@@ -1,24 +1,93 @@
 ﻿using Magazine.Core.Models;
 using Magazine.Core.Services;
-using Magazine.WebApi.Data;
-using Microsoft.EntityFrameworkCore;
 using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Text.Json;
 using System.Threading.Tasks;
 
 namespace Magazine.WebApi.Services
 {
-    public class ProductService : IProductService //Реализация сервиса для работы с товарами
+ 
+    /// Реализация сервиса для работы с товарами через файловую систему
+ 
+    public class ProductService : IProductService
     {
-        private readonly AppDbContext _context;
+        private readonly IConfiguration _configuration;
+        private readonly string _filePath;
+        private readonly Dictionary<Guid, Product> _products = new();
+        private readonly Mutex _mutex = new(false, "ProductServiceMutex");
 
-        public ProductService(AppDbContext context)
+        public ProductService(IConfiguration configuration)
         {
-            _context = context; 
+            _configuration = configuration;
+            _filePath = _configuration["DatabaseFilePath"] ?? "database.txt";
+            InitFromFile();
         }
 
-        public async Task<Product> AddAsync(Product product) //Добавляет новый товар в базу данных
+     
+        /// Инициализирует данные из файла при запуске
+     
+        private void InitFromFile()
         {
-            if (product == null) 
+            try
+            {
+                if (File.Exists(_filePath))
+                {
+                    var json = File.ReadAllText(_filePath);
+                    var productsList = JsonSerializer.Deserialize<List<Product>>(json);
+
+                    if (productsList != null)
+                    {
+                        foreach (var product in productsList)
+                        {
+                            _products[product.Id] = product;
+                        }
+                        Console.WriteLine($"Загружено {_products.Count} товаров из файла {_filePath}");
+                    }
+                }
+                else
+                {
+                    Console.WriteLine($"Файл {_filePath} не найден, создаётся новый");
+                    WriteToFile();
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Ошибка при загрузке данных: {ex.Message}");
+                _products.Clear();
+            }
+        }
+
+     
+        /// Сохраняет данные в файл
+     
+        private void WriteToFile()
+        {
+            _mutex.WaitOne(); // Блокируем доступ для других потоков
+            try
+            {
+                var productsList = new List<Product>(_products.Values);
+                var json = JsonSerializer.Serialize(productsList, new JsonSerializerOptions
+                {
+                    WriteIndented = true // Красивое форматирование JSON
+                });
+
+                File.WriteAllText(_filePath, json);
+                Console.WriteLine($"Данные сохранены в файл {_filePath}");
+            }
+            finally
+            {
+                _mutex.ReleaseMutex(); // Освобождаем блокировку
+            }
+        }
+
+     
+        /// Добавляет новый товар
+     
+        public async Task<Product> AddAsync(Product product)
+        {
+            if (product == null)
                 throw new ArgumentNullException(nameof(product));
 
             if (string.IsNullOrWhiteSpace(product.Name))
@@ -27,65 +96,72 @@ namespace Magazine.WebApi.Services
             if (product.Price < 0)
                 throw new ArgumentException("Цена не может быть отрицательной", nameof(product.Price));
 
-            if (product.Id == Guid.Empty) 
+            // Генерируем новый Id, если не указан
+            if (product.Id == Guid.Empty)
             {
-                product.Id = Guid.NewGuid(); //Генерируем новый Id, если не указан
+                product.Id = Guid.NewGuid();
             }
 
-            _context.Products.Add(product);
-            await _context.SaveChangesAsync();
+            _products[product.Id] = product;
+            WriteToFile(); // Сохраняем на диск
 
-            return product;
+            return await Task.FromResult(product);
         }
 
-        public async Task<Product> RemoveAsync(Guid id) //Удаляет товар из базы данных
+     
+        /// Удаляет товар по Id
+     
+        public async Task<Product> RemoveAsync(Guid id)
         {
-            var product = await _context.Products.FindAsync(id);
-
-            if (product == null)
+            if (!_products.ContainsKey(id))
                 throw new KeyNotFoundException($"Товар с Id {id} не найден");
 
-            _context.Products.Remove(product);
-            await _context.SaveChangesAsync();
+            var product = _products[id];
+            _products.Remove(id);
+            WriteToFile(); // Сохраняем на диск
 
-            return product;
+            return await Task.FromResult(product);
         }
 
-        public async Task<Product> EditAsync(Product product) //Изменяет существующий товар
+     
+        /// Изменяет существующий товар
+     
+        public async Task<Product> EditAsync(Product product)
         {
             if (product == null)
                 throw new ArgumentNullException(nameof(product));
 
-            var existingProduct = await _context.Products.FindAsync(product.Id);
-
-            if (existingProduct == null)
+            if (!_products.ContainsKey(product.Id))
                 throw new KeyNotFoundException($"Товар с Id {product.Id} не найден");
 
-            //Обновляем свойства
-            existingProduct.Name = product.Name;
-            existingProduct.Definition = product.Definition;
-            existingProduct.Price = product.Price;
-            existingProduct.Image = product.Image;
+            _products[product.Id] = product;
+            WriteToFile(); // Сохраняем на диск
 
-            _context.Products.Update(existingProduct);
-            await _context.SaveChangesAsync();
-
-            return existingProduct;
+            return await Task.FromResult(product);
         }
 
-        public async Task<Product?> SearchAsync(Guid? id = null, string? name = null) //Ищет товар по параметрам
+     
+        /// Ищет товар по параметрам
+     
+        public async Task<Product?> SearchAsync(Guid? id = null, string? name = null)
         {
-            if (id.HasValue)
+            if (id.HasValue && _products.ContainsKey(id.Value))
             {
-                return await _context.Products.FindAsync(id.Value);
+                return await Task.FromResult<Product?>(_products[id.Value]);
             }
 
             if (!string.IsNullOrWhiteSpace(name))
             {
-                return await _context.Products.FirstOrDefaultAsync(p => p.Name.ToLower() == name.ToLower());
+                foreach (var product in _products.Values)
+                {
+                    if (product.Name.Equals(name, StringComparison.OrdinalIgnoreCase))
+                    {
+                        return await Task.FromResult<Product?>(product);
+                    }
+                }
             }
 
-            return null;
+            return await Task.FromResult<Product?>(null);
         }
     }
 }

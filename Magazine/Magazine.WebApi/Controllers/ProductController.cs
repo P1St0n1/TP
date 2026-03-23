@@ -6,28 +6,35 @@ using System.Threading.Tasks;
 
 namespace Magazine.WebApi.Controllers
 {
-    //Контроллер для работы с товарами
+ 
+    /// Контроллер для работы с товарами
+ 
     [ApiController]
     [Route("api/[controller]")]
     public class ProductController : ControllerBase
     {
         private readonly IProductService _productService;
 
+     
+        /// Конструктор контроллера с внедрением зависимости
+     
         public ProductController(IProductService productService)
         {
             _productService = productService;
         }
 
-        //Добавляет новый товар
+     
+        /// Добавляет новый товар
+     
         [HttpPost]
-        public async Task<ActionResult<Product>> Add([FromBody] Product product) 
+        public async Task<ActionResult<Product>> Add([FromBody] Product product)
         {
             try
             {
                 var createdProduct = await _productService.AddAsync(product);
                 return Ok(createdProduct);
             }
-            catch (ArgumentException ex) 
+            catch (ArgumentException ex)
             {
                 return BadRequest(new { error = ex.Message });
             }
@@ -37,7 +44,9 @@ namespace Magazine.WebApi.Controllers
             }
         }
 
-        //Удаляет товар по Id
+     
+        /// Удаляет товар по Id
+     
         [HttpDelete("{id}")]
         public async Task<ActionResult<Product>> Remove(Guid id)
         {
@@ -56,9 +65,11 @@ namespace Magazine.WebApi.Controllers
             }
         }
 
-        //Изменяет существующий товар
+     
+        /// Изменяет существующий товар
+     
         [HttpPut]
-        public async Task<ActionResult<Product>> Edit([FromBody] Product product) 
+        public async Task<ActionResult<Product>> Edit([FromBody] Product product)
         {
             try
             {
@@ -75,13 +86,15 @@ namespace Magazine.WebApi.Controllers
             }
             catch (Exception ex)
             {
-                return StatusCode(500, new { error = $"Внутренняя ошибка сервера {ex.Message}" });
+                return StatusCode(500, new { error = $"Внутренняя ошибка сервера: {ex.Message}" });
             }
         }
 
-        //Ищет товар по Id
+     
+        /// Ищет товар по Id
+     
         [HttpGet("{id}")]
-        public async Task<ActionResult<Product>> GetByld(Guid id)
+        public async Task<ActionResult<Product>> GetById(Guid id)
         {
             try
             {
@@ -100,7 +113,9 @@ namespace Magazine.WebApi.Controllers
             }
         }
 
-        //Ищет товар по названию
+     
+        /// Ищет товар по названию
+     
         [HttpGet("search")]
         public async Task<ActionResult<Product>> GetByName([FromQuery] string name)
         {

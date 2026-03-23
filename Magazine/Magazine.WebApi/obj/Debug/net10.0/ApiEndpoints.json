@@ -79,7 +79,7 @@
   },
   {
     "ContainingType": "Magazine.WebApi.Controllers.ProductController",
-    "Method": "GetByld",
+    "Method": "GetById",
     "RelativePath": "api/Product/{id}",
     "HttpMethod": "GET",
     "IsController": true,
