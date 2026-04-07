@@ -3,36 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|solutionrelative:magazine.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{AA4AB46C-A89B-6761-FC85-75F73C04D6D1}|Magazine.Tests\\Magazine.Tests.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.tests\\testsproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA4AB46C-A89B-6761-FC85-75F73C04D6D1}|Magazine.Tests\\Magazine.Tests.csproj|solutionrelative:magazine.tests\\testsproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62B9C5CE-591C-2BE6-4576-F3E341723F2C}|Magazine\\Magazine.Core.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62B9C5CE-591C-2BE6-4576-F3E341723F2C}|Magazine\\Magazine.Core.csproj|solutionrelative:magazine\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AA4AB46C-A89B-6761-FC85-75F73C04D6D1}|Magazine.Tests\\Magazine.Tests.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.tests\\testsproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA4AB46C-A89B-6761-FC85-75F73C04D6D1}|Magazine.Tests\\Magazine.Tests.csproj|solutionrelative:magazine.tests\\testsproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{62B9C5CE-591C-2BE6-4576-F3E341723F2C}|Magazine\\Magazine.Core.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{62B9C5CE-591C-2BE6-4576-F3E341723F2C}|Magazine\\Magazine.Core.csproj|solutionrelative:magazine\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|solutionrelative:magazine.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.webapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|solutionrelative:magazine.webapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|solutionrelative:magazine.webapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.webapi\\database.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|solutionrelative:magazine.webapi\\database.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{331E22E3-92AF-D3A4-6A9C-21D401F45749}|Magazine.WebApi\\Magazine.WebApi.csproj|solutionrelative:magazine.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{AA4AB46C-A89B-6761-FC85-75F73C04D6D1}|Magazine.Tests\\Magazine.Tests.csproj|c:\\users\\\u0432\u0430\u0434\u0438\u043C\\desktop\\\u0442\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\magazine\\magazine.tests\\testdatabase.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA4AB46C-A89B-6761-FC85-75F73C04D6D1}|Magazine.Tests\\Magazine.Tests.csproj|solutionrelative:magazine.tests\\testdatabase.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,110 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Magazine.WebApi\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Magazine.WebApi\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-23T08:38:19.868Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "database.txt",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\database.txt",
-              "RelativeDocumentMoniker": "Magazine.WebApi\\database.txt",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\database.txt",
-              "RelativeToolTip": "Magazine.WebApi\\database.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-03-23T08:14:59.328Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\appsettings.json",
-              "RelativeDocumentMoniker": "Magazine.WebApi\\appsettings.json",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\appsettings.json",
-              "RelativeToolTip": "Magazine.WebApi\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-23T08:06:47.685Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "Magazine.WebApi\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "Magazine.WebApi\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T18:00:37.801Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "Magazine.WebApi\\Services\\ProductService.cs",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Services\\ProductService.cs",
-              "RelativeToolTip": "Magazine.WebApi\\Services\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T17:02:27.199Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Program.cs",
-              "RelativeDocumentMoniker": "Magazine.WebApi\\Program.cs",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.WebApi\\Program.cs",
-              "RelativeToolTip": "Magazine.WebApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T16:56:22.555Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine\\Services\\IProductService.cs",
-              "RelativeDocumentMoniker": "Magazine\\Services\\IProductService.cs",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine\\Services\\IProductService.cs",
-              "RelativeToolTip": "Magazine\\Services\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Title": "TestDatabase.txt",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.Tests\\TestDatabase.txt",
+              "RelativeDocumentMoniker": "Magazine.Tests\\TestDatabase.txt",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.Tests\\TestDatabase.txt",
+              "RelativeToolTip": "Magazine.Tests\\TestDatabase.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-07T19:29:20.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestsProductService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.Tests\\TestsProductService.cs",
+              "RelativeDocumentMoniker": "Magazine.Tests\\TestsProductService.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.Tests\\TestsProductService.cs",
+              "RelativeToolTip": "Magazine.Tests\\TestsProductService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T16:45:47.597Z",
+              "WhenOpened": "2026-04-07T19:18:42.667Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "Magazine\\Models\\Product.cs",
-              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine\\Models\\Product.cs",
-              "RelativeToolTip": "Magazine\\Models\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "TestsProductController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.Tests\\TestsProductController.cs",
+              "RelativeDocumentMoniker": "Magazine.Tests\\TestsProductController.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u0434\u0438\u043C\\Desktop\\\u0422\u0435\u0445\u043D\u043E\u043B\u043E\u0433\u0438\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\\lab1\\Magazine\\Magazine.Tests\\TestsProductController.cs",
+              "RelativeToolTip": "Magazine.Tests\\TestsProductController.cs",
+              "ViewState": "AgIAAO8AAAAAAAAAAADwv/8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T16:45:42.726Z",
+              "WhenOpened": "2026-04-07T19:18:02.414Z",
               "EditorCaption": ""
             }
           ]

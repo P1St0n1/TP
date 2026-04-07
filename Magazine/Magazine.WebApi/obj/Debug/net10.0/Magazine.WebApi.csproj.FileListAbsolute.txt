@@ -1,7 +1,7 @@
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\appsettings.Development.json
-C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\appsettings.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\Magazine.WebApi.staticwebassets.endpoints.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\Magazine.WebApi.exe
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\appsettings.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\Magazine.WebApi.deps.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\Magazine.WebApi.runtimeconfig.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\bin\Debug\net10.0\Magazine.WebApi.dll
@@ -145,7 +145,6 @@ C:\Users\Вадим\Desktop\Технологии программировани�
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\Magazine.A2F1A473.Up2Date
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\Magazine.WebApi.dll
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine.WebApi\obj\Debug\net10.0\refint\Magazine.WebApi.dll
