@@ -10,12 +10,12 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("Magazine.Core")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("Magazine.core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+00758b88a0b211317ce8a097324bee202943971a")]
-[assembly: System.Reflection.AssemblyProductAttribute("Magazine.Core")]
-[assembly: System.Reflection.AssemblyTitleAttribute("Magazine.Core")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51bfae22795701b54b763794b68853cdd2534cbb")]
+[assembly: System.Reflection.AssemblyProductAttribute("Magazine.core")]
+[assembly: System.Reflection.AssemblyTitleAttribute("Magazine.core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 
 // Создано классом WriteCodeFragment MSBuild.

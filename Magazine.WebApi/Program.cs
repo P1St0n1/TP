@@ -1,29 +1,30 @@
 ﻿using Magazine.Core.Services;
 using Magazine.WebApi.Data;
 using Magazine.WebApi.Services;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Добавляем строку подключения к SQLite
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
-    ?? "Data Source=products.db";
+// П.4: Строка подключения через IConfiguration
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? "Data Source=products.db";
 
-// Регистрируем DataBase как Singleton
-builder.Services.AddSingleton<DataBase>(sp => new DataBase(connectionString));
+// П.1,2,7: Регистрация DbContext и привязка интерфейса к реализации
+builder.Services.AddDbContext<ApplicationContext>(options => options.UseSqlite(connectionString));
+builder.Services.AddScoped<IProductService, DataBaseProductService>();
 
-// Регистрируем сервис с внедрением зависимостей
-builder.Services.AddSingleton<IProductService, ProductService>();
-
-// Добавляем контроллеры
 builder.Services.AddControllers();
-
-// Настройка Swagger для документации API
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-// Конфигурация HTTP-запросов
+// П.3: Создание БД при первом запуске (не пересоздаёт, если уже есть)
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<ApplicationContext>();
+    context.Database.EnsureCreated();
+}
+
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
@@ -33,5 +34,4 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 app.UseAuthorization();
 app.MapControllers();
-
 app.Run();

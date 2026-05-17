@@ -1,13 +1,20 @@
-﻿using System;
+﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.EntityFrameworkCore;
 
 namespace Magazine.Core.Models
 {
-    public class Product //Модель товара в интернет магазине
+    // П.5: Явное указание индекса через атрибут (EF Core 5+)
+    [Index(nameof(Id))]
+    public class Product
     {
-        public Guid Id { get; set; } //Уникальный идентификатор товара
-        public string Name { get; set; } = string.Empty; //Название товара
-        public string Definition { get; set; } = string.Empty; //Текстовое описание товара
-        public decimal Price { get; set; } //Стоимость товара
-        public string? Image { get; set; } //Путь к изображению товара
+        [Key]
+        public Guid Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public string Definition { get; set; } = string.Empty;
+        public decimal Price { get; set; }
+        public string? Image { get; set; }
+
+        // П.8: Новое поле для миграции
+        public string? Category { get; set; }
     }
 }

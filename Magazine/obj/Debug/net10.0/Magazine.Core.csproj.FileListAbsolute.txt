@@ -10,3 +10,4 @@ C:\Users\Вадим\Desktop\Технологии программировани�
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\refint\Magazine.Core.dll
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.pdb
 C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\ref\Magazine.Core.dll
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.csproj.AssemblyReference.cache
