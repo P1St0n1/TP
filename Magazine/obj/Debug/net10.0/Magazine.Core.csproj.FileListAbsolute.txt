@@ -1,0 +1,12 @@
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\bin\Debug\net10.0\Magazine.Core.deps.json
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\bin\Debug\net10.0\Magazine.Core.dll
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\bin\Debug\net10.0\Magazine.Core.pdb
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.AssemblyInfoInputs.cache
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.AssemblyInfo.cs
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.csproj.CoreCompileInputs.cache
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.sourcelink.json
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.dll
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\refint\Magazine.Core.dll
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\Magazine.Core.pdb
+C:\Users\Вадим\Desktop\Технологии программирования\lab1\Magazine\Magazine\obj\Debug\net10.0\ref\Magazine.Core.dll

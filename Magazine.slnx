@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Magazine.Tests/Magazine.Tests.csproj" />
+  <Project Path="Magazine.WebApi/Magazine.WebApi.csproj" />
+  <Project Path="Magazine/Magazine.Core.csproj" />
+</Solution>

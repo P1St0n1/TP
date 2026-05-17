@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+    "Name": "string",
+    "Definition": "string",
+    "Price": 0,
+    "Image": "string"
+  },
+  {
+    "Id": "5e8c664b-3538-4453-a5da-9da0ac77d3c7",
+    "Name": "\u0421\u043C\u0430\u0440\u0442\u0444\u043E\u043D",
+    "Definition": "\u0424\u043B\u0430\u0433\u043C\u0430\u043D\u0441\u043A\u0438\u0439 \u0441\u043C\u0430\u0440\u0442\u0444\u043E\u043D",
+    "Price": 59999.99,
+    "Image": "phone.jpg"
+  },
+  {
+    "Id": "1954db5f-8e5b-4705-aa0f-b9a74df5e617",
+    "Name": "string",
+    "Definition": "string",
+    "Price": 0,
+    "Image": "string"
+  }
+]
